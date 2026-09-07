@@ -44,7 +44,7 @@ export default function WorkPage() {
               <div className="relative aspect-[16/10] overflow-hidden border border-black/15 bg-[#e7e3da]">
                 <Image
                   src={project.image}
-                  alt={`${project.title} mobile application interface showcase`}
+                  alt={`${project.title} product interface showcase`}
                   width={project.width}
                   height={project.height}
                   sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 400px"
