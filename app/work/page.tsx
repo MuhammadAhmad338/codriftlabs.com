@@ -34,32 +34,33 @@ export default function WorkPage() {
             <h1 className="max-w-5xl text-[clamp(54px,8.5vw,124px)] font-semibold leading-[.88] tracking-[-.075em]">Products made to <em className="font-serif font-normal text-[#ff5c45]">move.</em></h1>
             <div className="border-l border-white/20 pl-6">
               <p className="text-[16px] leading-7 text-white/60">A selection of mobile applications, AI-powered products, and purposeful digital experiences designed and engineered by CoDrift Labs.</p>
-              <p className="mt-7 font-mono text-[10px] uppercase tracking-[.12em] text-[#c6ff43]">07 projects / One focused team</p>
+              <p className="mt-7 font-mono text-[10px] uppercase tracking-[.12em] text-[#c6ff43]">12 projects / One focused team</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1600px] px-5 py-16 md:px-[6vw] md:py-28">
-        <div className="grid gap-x-6 gap-y-14 md:grid-cols-2 md:gap-y-20">
+      <section className="mx-auto max-w-[1280px] px-5 py-14 md:px-8 md:py-20">
+        <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
           {projects.map((project, index) => (
-            <article key={project.title} className={`group ${index === 0 || index === 4 ? "md:col-span-2" : ""}`}>
-              <div className="relative overflow-hidden border border-black/15 bg-[#e7e3da]">
+            <article key={project.title} className="group flex min-w-0 flex-col transition-transform duration-300 hover:-translate-y-1">
+              <div className="relative aspect-[16/10] overflow-hidden border border-black/15 bg-[#e7e3da]">
                 <Image
                   src={project.image}
                   alt={`${project.title} mobile application interface showcase`}
                   width={project.width}
                   height={project.height}
-                  sizes={index === 0 || index === 4 ? "(max-width: 768px) 100vw, 88vw" : "(max-width: 768px) 100vw, 44vw"}
+                  sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 400px"
                   priority={index === 0}
-                  className="h-auto w-full transition-transform duration-700 ease-out group-hover:scale-[1.018]"
+                  className="h-full w-full object-contain transition-transform duration-700 ease-out group-hover:scale-[1.025]"
                 />
-                <span className="absolute right-4 top-4 grid size-11 place-items-center bg-[#0a0d14]/90 font-mono text-[9px] font-semibold text-white backdrop-blur">0{index + 1}</span>
+                <span className="absolute right-3 top-3 grid size-9 place-items-center bg-[#0a0d14]/90 font-mono text-[8px] font-semibold text-white backdrop-blur">{String(index + 1).padStart(2, "0")}</span>
               </div>
-              <div className={`grid gap-6 border-x border-b border-black/15 bg-[#fffdf8] p-6 md:p-8 ${index === 0 || index === 4 ? "lg:grid-cols-[.8fr_1fr_auto] lg:items-end" : ""}`}>
-                <div><span className="font-mono text-[9px] font-bold tracking-[.12em] text-[#ff5c45]">{project.category}</span><h2 className="mt-3 text-3xl font-semibold tracking-[-.05em] md:text-[42px]">{project.title}</h2></div>
-                <p className="max-w-xl text-[13px] leading-6 text-[#686b70]">{project.description}</p>
-                <div className="flex flex-wrap gap-2 lg:justify-end">{project.tags.map((tag) => <span key={tag} className="border border-black/15 px-3 py-2 font-mono text-[9px] font-semibold uppercase tracking-[.05em]">{tag}</span>)}</div>
+              <div className="flex flex-1 flex-col border-x border-b border-black/15 bg-[#fffdf8] p-5">
+                <span className="font-mono text-[8px] font-bold tracking-[.12em] text-[#ff5c45]">{project.category}</span>
+                <h2 className="mt-2 text-[26px] font-semibold tracking-[-.05em]">{project.title}</h2>
+                <p className="mt-3 text-[12px] leading-5 text-[#686b70]">{project.description}</p>
+                <div className="mt-5 flex flex-wrap gap-1.5">{project.tags.map((tag) => <span key={tag} className="border border-black/15 px-2.5 py-1.5 font-mono text-[8px] font-semibold uppercase tracking-[.04em]">{tag}</span>)}</div>
               </div>
             </article>
           ))}
