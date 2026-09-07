@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ContactForm } from "./contact-form";
+import { projects } from "./projects";
 
 const services = [
   { number: "01", title: "Product engineering", description: "Scalable web platforms, mobile apps, and SaaS products engineered around your business model.", tags: ["Web development", "Mobile apps", "SaaS platforms"] },
@@ -18,16 +19,6 @@ const aiSolutions = [
   ["A8", "Sales qualification agents", "Automated lead research, qualification, routing, and follow-up."],
   ["A9", "Business automation", "Connected systems that turn complex internal processes into flows."],
   ["A10", "Custom AI for SaaS", "Defensible AI capabilities designed around your users and data."],
-];
-
-const projects = [
-  { category: "MOBILE PRODUCT", title: "Sora VPN", description: "A polished VPN experience with onboarding, premium plans, global server selection, and account management.", image: "/projects/soravpn.png", width: 1920, height: 1080, tags: ["Mobile app", "Product design", "VPN"] },
-  { category: "PRODUCTIVITY APP", title: "TaskFlow", description: "A focused task manager that makes capturing, prioritizing, and completing work feel effortless.", image: "/projects/taskflow.png", width: 1024, height: 682, tags: ["Mobile app", "UI/UX", "Productivity"] },
-  { category: "MOBILE PRODUCT", title: "Seel VPN", description: "A characterful privacy app with live connection controls, server discovery, and subscription management.", image: "/projects/seelvpn.png", width: 1920, height: 1080, tags: ["Mobile app", "UI/UX", "Privacy"] },
-  { category: "SECURITY APP", title: "TytanVPN", description: "A dark, high-performance VPN interface with advanced security controls and global server access.", image: "/projects/tytanvpn.png", width: 1920, height: 1080, tags: ["Mobile app", "Product design", "Security"] },
-  { category: "AI CAREER TOOL", title: "Resumely", description: "An intelligent resume builder with guided editing, flexible templates, and an embedded AI career coach.", image: "/projects/resumely-app.png", width: 1920, height: 1200, tags: ["AI assistant", "Mobile app", "SaaS"] },
-  { category: "MOBILE PRODUCT", title: "Rocky VPN", description: "A distinctive consumer VPN product combining quick connections with clear server and account controls.", image: "/projects/rockyvpn.png", width: 1920, height: 960, tags: ["Mobile app", "UI/UX", "VPN"] },
-  { category: "AI DEVELOPER TOOL", title: "DevKitTools", description: "A pocket developer toolkit with offline utilities, favorites, secure generators, and a built-in AI coding assistant.", image: "/projects/devkittools-app.png", width: 1920, height: 1152, tags: ["AI assistant", "Developer tools", "Mobile app"] },
 ];
 
 const technologies = ["Next.js", "TypeScript", "React", "React Native", "Node.js", "Python", "OpenAI", "LangChain", "AWS", "PostgreSQL", "Docker", "Vercel"];
@@ -59,13 +50,13 @@ export default function Home() {
       <header className="site-header">
         <a className="brand" href="#top" aria-label="CoDrift Labs home"><BrandMark /><span>CoDrift Labs</span></a>
         <nav className="desktop-nav" aria-label="Primary navigation">
-          <a href="#services">Services</a><a href="#ai">AI Solutions</a><a href="#work">Work</a><a href="#about">About</a>
+          <a href="#services">Services</a><a href="#ai">AI Solutions</a><a href="/work">Work</a><a href="#about">About</a>
         </nav>
         <a className="button button-small button-dark header-cta" href="#contact">Start a project <Arrow /></a>
         <details className="mobile-menu">
           <summary aria-label="Open navigation"><span /><span /></summary>
           <nav aria-label="Mobile navigation">
-            <a href="#services">Services</a><a href="#ai">AI Solutions</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Start a project <Arrow /></a>
+            <a href="#services">Services</a><a href="#ai">AI Solutions</a><a href="/work">Work</a><a href="#about">About</a><a href="#contact">Start a project <Arrow /></a>
           </nav>
         </details>
       </header>
@@ -78,7 +69,7 @@ export default function Home() {
           <p>CoDrift Labs helps ambitious companies launch digital products, automate operations, and put AI to work where it matters.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#contact">Build with us <Arrow /></a>
-            <a className="text-link" href="#work">View our work <span>↓</span></a>
+            <a className="text-link" href="/work">View our work <Arrow /></a>
           </div>
         </div>
         <div className="hero-visual reveal delay-1" aria-label="Connected AI systems illustration">
@@ -150,7 +141,7 @@ export default function Home() {
       <section className="work section" id="work">
         <SectionIntro eyebrow="Featured work" title="Digital products that create measurable movement." body="A look at the kinds of complex product and AI challenges we solve." />
         <div className="project-list">
-          {projects.map((project, index) => (
+          {projects.slice(0, 3).map((project, index) => (
             <article className="project-card" key={project.title}>
               <div className="project-image">
                 <Image src={project.image} alt={`${project.title} mobile application interface showcase`} width={project.width} height={project.height} sizes={index === 0 || index === 4 ? "(max-width: 820px) 100vw, 88vw" : "(max-width: 820px) 100vw, 44vw"} priority={index === 0} />
@@ -164,7 +155,7 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <div className="center-action"><a className="button button-outline" href="#contact">Start a project <Arrow /></a></div>
+        <div className="center-action"><a className="button button-outline" href="/work">View all projects <Arrow /></a></div>
       </section>
 
       <section className="tech-section">
@@ -189,7 +180,7 @@ export default function Home() {
       </section>
 
       <footer>
-        <div className="footer-main"><a className="brand footer-brand" href="#top"><BrandMark /><span>CoDrift Labs</span></a><p>Software engineering + AI systems<br />for ambitious companies.</p><div className="footer-links"><div><span>EXPLORE</span><a href="#services">Services</a><a href="#ai">AI Solutions</a><a href="#work">Work</a><a href="#about">About</a></div><div><span>CONNECT</span><a href="mailto:hello@codriftlabs.com">Email</a><a href="#contact">LinkedIn</a><a href="#contact">Clutch</a></div></div></div>
+        <div className="footer-main"><a className="brand footer-brand" href="#top"><BrandMark /><span>CoDrift Labs</span></a><p>Software engineering + AI systems<br />for ambitious companies.</p><div className="footer-links"><div><span>EXPLORE</span><a href="#services">Services</a><a href="#ai">AI Solutions</a><a href="/work">Work</a><a href="#about">About</a></div><div><span>CONNECT</span><a href="mailto:hello@codriftlabs.com">Email</a><a href="#contact">LinkedIn</a><a href="#contact">Clutch</a></div></div></div>
         <div className="footer-bottom"><span>© 2026 CoDrift Labs. All rights reserved.</span><span>Privacy · Terms</span><a href="#top">Back to top ↑</a></div>
       </footer>
     </main>
