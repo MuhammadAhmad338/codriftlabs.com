@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { BrandMark } from "../brand-mark";
 import { projects } from "../projects";
 
 export const metadata: Metadata = {
@@ -8,15 +9,11 @@ export const metadata: Metadata = {
   description: "Explore mobile products, AI tools, and digital experiences designed and built by CoDrift Labs.",
 };
 
-function Mark() {
-  return <span className="brand-mark" aria-hidden="true"><span /><span /></span>;
-}
-
 export default function WorkPage() {
   return (
     <main className="min-h-screen bg-[#f4f1ea] text-[#0a0d14]">
       <header className="sticky top-0 z-50 flex h-[74px] items-center justify-between border-b border-black/10 bg-[#f4f1ea]/90 px-5 backdrop-blur-xl md:h-[86px] md:px-[6vw]">
-        <Link href="/" className="brand" aria-label="CoDrift Labs home"><Mark /><span>CoDrift Labs</span></Link>
+        <Link href="/" className="brand" aria-label="CoDrift Labs home"><BrandMark /><span>CoDrift Labs</span></Link>
         <nav className="hidden items-center gap-8 text-[13px] font-semibold md:flex" aria-label="Portfolio navigation">
           <Link href="/#services" className="transition-colors hover:text-[#ff5c45]">Services</Link>
           <Link href="/#ai" className="transition-colors hover:text-[#ff5c45]">AI Solutions</Link>
