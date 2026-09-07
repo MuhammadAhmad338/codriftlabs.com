@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ContactForm } from "./contact-form";
 
 const services = [
@@ -20,9 +21,13 @@ const aiSolutions = [
 ];
 
 const projects = [
-  { category: "AI OPERATIONS PLATFORM", title: "Atlas / Service intelligence", description: "A RAG-powered operations assistant that turns internal documentation and ticket history into instant, cited answers.", metric: "64%", metricLabel: "faster ticket resolution", tone: "coral", tags: ["Next.js", "OpenAI", "RAG", "AWS"] },
-  { category: "B2B SAAS PRODUCT", title: "Nexa / Workflow OS", description: "A multi-tenant automation platform that gives lean teams a visual way to orchestrate complex business processes.", metric: "3.2×", metricLabel: "more workflows shipped", tone: "lime", tags: ["React", "Node.js", "PostgreSQL", "Stripe"] },
-  { category: "MOBILE FINTECH", title: "Flux / Money in motion", description: "A polished cross-platform app with real-time transaction insights, smart budgets, and secure financial integrations.", metric: "4.8", metricLabel: "average app rating", tone: "blue", tags: ["React Native", "TypeScript", "AWS", "Plaid"] },
+  { category: "MOBILE PRODUCT", title: "Sora VPN", description: "A polished VPN experience with onboarding, premium plans, global server selection, and account management.", image: "/projects/soravpn.png", width: 1920, height: 1080, tags: ["Mobile app", "Product design", "VPN"] },
+  { category: "PRODUCTIVITY APP", title: "TaskFlow", description: "A focused task manager that makes capturing, prioritizing, and completing work feel effortless.", image: "/projects/taskflow.png", width: 1024, height: 682, tags: ["Mobile app", "UI/UX", "Productivity"] },
+  { category: "MOBILE PRODUCT", title: "Seel VPN", description: "A characterful privacy app with live connection controls, server discovery, and subscription management.", image: "/projects/seelvpn.png", width: 1920, height: 1080, tags: ["Mobile app", "UI/UX", "Privacy"] },
+  { category: "SECURITY APP", title: "TytanVPN", description: "A dark, high-performance VPN interface with advanced security controls and global server access.", image: "/projects/tytanvpn.png", width: 1920, height: 1080, tags: ["Mobile app", "Product design", "Security"] },
+  { category: "AI CAREER TOOL", title: "Resumely", description: "An intelligent resume builder with guided editing, flexible templates, and an embedded AI career coach.", image: "/projects/resumely-app.png", width: 1920, height: 1200, tags: ["AI assistant", "Mobile app", "SaaS"] },
+  { category: "MOBILE PRODUCT", title: "Rocky VPN", description: "A distinctive consumer VPN product combining quick connections with clear server and account controls.", image: "/projects/rockyvpn.png", width: 1920, height: 960, tags: ["Mobile app", "UI/UX", "VPN"] },
+  { category: "AI DEVELOPER TOOL", title: "DevKitTools", description: "A pocket developer toolkit with offline utilities, favorites, secure generators, and a built-in AI coding assistant.", image: "/projects/devkittools-app.png", width: 1920, height: 1152, tags: ["AI assistant", "Developer tools", "Mobile app"] },
 ];
 
 const technologies = ["Next.js", "TypeScript", "React", "React Native", "Node.js", "Python", "OpenAI", "LangChain", "AWS", "PostgreSQL", "Docker", "Vercel"];
@@ -146,14 +151,20 @@ export default function Home() {
         <SectionIntro eyebrow="Featured work" title="Digital products that create measurable movement." body="A look at the kinds of complex product and AI challenges we solve." />
         <div className="project-list">
           {projects.map((project, index) => (
-            <article className={`project-card project-${project.tone}`} key={project.title}>
-              <div className="project-copy"><span className="micro-label">{project.category}</span><h3>{project.title}</h3><p>{project.description}</p><div className="tag-list project-tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></div>
-              <div className="project-art" aria-hidden="true"><div className="project-window"><div className="window-top"><i /><i /><i /><span>0{index + 1}</span></div><div className="window-canvas"><div className="data-ring"><span>{project.metric}</span></div><div className="data-lines"><i /><i /><i /><i /></div></div></div></div>
-              <div className="project-metric"><strong>{project.metric}</strong><span>{project.metricLabel}</span></div>
+            <article className="project-card" key={project.title}>
+              <div className="project-image">
+                <Image src={project.image} alt={`${project.title} mobile application interface showcase`} width={project.width} height={project.height} sizes={index === 0 || index === 4 ? "(max-width: 820px) 100vw, 88vw" : "(max-width: 820px) 100vw, 44vw"} priority={index === 0} />
+                <span className="project-count">0{index + 1}</span>
+              </div>
+              <div className="project-copy">
+                <div><span className="micro-label">{project.category}</span><h3>{project.title}</h3></div>
+                <p>{project.description}</p>
+                <div className="tag-list project-tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
+              </div>
             </article>
           ))}
         </div>
-        <div className="center-action"><a className="button button-outline" href="#contact">View our work <Arrow /></a></div>
+        <div className="center-action"><a className="button button-outline" href="#contact">Start a project <Arrow /></a></div>
       </section>
 
       <section className="tech-section">
