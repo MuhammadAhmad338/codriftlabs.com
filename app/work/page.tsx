@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { BrandMark } from "../brand-mark";
 import { projects } from "../projects";
+import { SiteHeader } from "../site-header";
 
 export const metadata: Metadata = {
   title: "Our Work | CoDrift Labs",
@@ -12,16 +12,7 @@ export const metadata: Metadata = {
 export default function WorkPage() {
   return (
     <main className="min-h-screen bg-[#f4f1ea] text-[#0a0d14]">
-      <header className="sticky top-0 z-50 flex h-[74px] items-center justify-between border-b border-black/10 bg-[#f4f1ea]/90 px-5 backdrop-blur-xl md:h-[86px] md:px-[6vw]">
-        <Link href="/" className="brand" aria-label="CoDrift Labs home"><BrandMark /><span>CoDrift Labs</span></Link>
-        <nav className="hidden items-center gap-8 text-[13px] font-semibold md:flex" aria-label="Portfolio navigation">
-          <Link href="/#services" className="transition-colors hover:text-[#ff5c45]">Services</Link>
-          <Link href="/#ai" className="transition-colors hover:text-[#ff5c45]">AI Solutions</Link>
-          <Link href="/work" className="text-[#ff5c45]">Work</Link>
-          <Link href="/#about" className="transition-colors hover:text-[#ff5c45]">About</Link>
-        </nav>
-        <Link href="/#contact" className="flex min-h-11 items-center gap-3 bg-[#0a0d14] px-4 text-[10px] font-bold uppercase tracking-[.08em] text-white transition-colors hover:bg-[#ff5c45] md:px-5">Start a project <span>↗</span></Link>
-      </header>
+      <SiteHeader current="work" />
 
       <section className="relative overflow-hidden border-b border-white/10 bg-[#0c1019] px-5 pb-20 pt-20 text-white md:px-[6vw] md:pb-28 md:pt-28">
         <div className="pointer-events-none absolute inset-0 opacity-25 [background-image:linear-gradient(rgba(255,255,255,.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.06)_1px,transparent_1px)] [background-size:46px_46px]" />

@@ -2,6 +2,7 @@ import Image from "next/image";
 import { BrandMark } from "./brand-mark";
 import { ContactForm } from "./contact-form";
 import { projects } from "./projects";
+import { SiteHeader } from "./site-header";
 
 const services = [
   { number: "01", title: "Product engineering", description: "Scalable web platforms, mobile apps, and SaaS products engineered around your business model.", tags: ["Web development", "Mobile apps", "SaaS platforms"] },
@@ -32,7 +33,7 @@ const process = [
 const stats = [["30+", "Products launched"], ["12", "Industries served"], ["4.9/5", "Partner satisfaction"], ["100%", "Senior delivery team"]];
 
 const sectionClass = "px-5 py-[90px] md:px-[6vw] md:py-[120px]";
-const brandClass = "inline-flex items-center gap-3 text-base font-bold tracking-[-.04em] sm:text-lg";
+const brandClass = "inline-flex items-center gap-2.5 whitespace-nowrap text-[15px] font-bold tracking-[-.04em] sm:gap-3 sm:text-lg";
 const buttonClass = "inline-flex min-h-[54px] items-center justify-center gap-5 border border-transparent px-6 text-[13px] font-bold uppercase tracking-[.06em] transition duration-300 hover:-translate-y-0.5";
 const textLinkClass = "inline-flex items-center gap-9 border-b border-current pb-1 text-[13px] font-bold uppercase tracking-[.05em]";
 const eyebrowClass = "flex items-center gap-2.5 pt-2.5 font-mono text-[10px] font-semibold uppercase tracking-[.12em]";
@@ -52,15 +53,10 @@ function SectionIntro({ eyebrow, title, body, light = false }: { eyebrow: string
 export default function Home() {
   return (
     <main>
-      <header className="absolute inset-x-0 top-0 z-20 mx-auto grid h-[74px] w-full max-w-[1440px] grid-cols-[1fr_auto] items-center border-b border-ink/10 bg-paper/90 px-5 backdrop-blur-lg md:h-[86px] md:grid-cols-[1fr_auto_1fr] md:px-[5vw]">
-        <a className={brandClass} href="#top" aria-label="CoDrift Labs home"><BrandMark /><span>CoDrift Labs</span></a>
-        <nav className="hidden items-center gap-8 text-[13px] font-semibold md:flex" aria-label="Primary navigation"><a className="transition-colors hover:text-coral" href="#services">Services</a><a className="transition-colors hover:text-coral" href="#ai">AI Solutions</a><a className="transition-colors hover:text-coral" href="/work">Work</a><a className="transition-colors hover:text-coral" href="#about">About</a></nav>
-        <a className={`${buttonClass} hidden min-h-[43px] justify-self-end bg-ink px-5 text-[11px] text-white hover:bg-coral md:inline-flex`} href="#contact">Start a project <Arrow /></a>
-        <details className="relative ml-auto md:hidden"><summary className="grid size-[42px] cursor-pointer list-none place-content-center gap-1.5 border border-line [&::-webkit-details-marker]:hidden" aria-label="Open navigation"><span className="h-px w-[18px] bg-ink" /><span className="h-px w-[18px] bg-ink" /></summary><nav className="absolute top-[50px] right-0 grid w-[min(310px,calc(100vw-48px))] bg-ink px-6 py-2.5 text-white shadow-2xl" aria-label="Mobile navigation">{[['#services', 'Services'], ['#ai', 'AI Solutions'], ['/work', 'Work'], ['#about', 'About'], ['#contact', 'Start a project ↗']].map(([href, label]) => <a className="border-b border-[#30343c] py-4 text-sm" href={href} key={label}>{label}</a>)}</nav></details>
-      </header>
+      <SiteHeader />
 
       <section className="relative grid min-h-0 grid-cols-1 gap-[42px] overflow-hidden bg-paper px-5 pt-[145px] [background-image:linear-gradient(90deg,rgba(10,13,20,.045)_1px,transparent_1px),linear-gradient(rgba(10,13,20,.045)_1px,transparent_1px)] [background-size:42px_42px] md:gap-[60px] md:px-[6vw] lg:min-h-[790px] lg:grid-cols-[minmax(0,1.05fr)_minmax(380px,.95fr)] lg:grid-rows-[1fr_auto] lg:pt-[190px]" id="top">
-        <div className="absolute inset-x-0 top-[86px] h-px bg-ink/10" /><div className="absolute -right-[180px] top-[70px] size-[500px] rounded-full bg-coral/15 blur-[80px]" />
+        <div className="absolute inset-x-0 top-[74px] h-px bg-ink/10 lg:top-[86px]" /><div className="absolute -right-[180px] top-[70px] size-[500px] rounded-full bg-coral/15 blur-[80px]" />
         <div className="z-10 max-w-[700px] self-center animate-reveal motion-reduce:animate-none"><div className="mb-7 inline-flex items-center gap-2 font-mono text-[11px] font-semibold uppercase tracking-[.09em]"><span className="size-[7px] rounded-full bg-coral shadow-[0_0_0_5px_rgba(255,92,69,.13)]" />Now taking on Q4 projects</div><h1 className="max-w-[850px] text-[clamp(51px,15.5vw,75px)] leading-[.92] font-semibold tracking-[-.074em] md:text-[clamp(56px,11vw,88px)] lg:text-[clamp(58px,7vw,108px)]">We build the software behind <em className="font-serif font-normal text-coral">what&apos;s next.</em></h1><p className="mt-7 mb-[38px] max-w-[610px] text-base leading-[1.65] text-[#484b50] md:mt-9 md:text-[clamp(17px,1.4vw,20px)]">CoDrift Labs helps ambitious companies launch digital products, automate operations, and put AI to work where it matters.</p><div className="flex flex-col items-start gap-8 sm:flex-row sm:items-center"><a className={`${buttonClass} bg-coral text-white hover:bg-[#f44932]`} href="#contact">Build with us <Arrow /></a><a className={textLinkClass} href="/work">View our work <Arrow /></a></div></div>
         <div className="relative z-10 min-h-[390px] self-center overflow-hidden border border-ink/20 bg-cream/75 animate-reveal [animation-delay:.12s] motion-reduce:animate-none md:min-h-[480px] lg:min-h-[510px]" aria-label="Connected AI systems illustration">
           <div className="absolute inset-x-0 top-0 z-10 flex h-11 items-center justify-between border-b border-ink/15 px-4 font-mono text-[8px] tracking-[.12em]"><span>SYSTEM / ONLINE</span><span className="text-coral"><i className="mr-1.5 inline-block size-1.5 animate-signal rounded-full bg-coral motion-reduce:animate-none" />LIVE</span></div>
