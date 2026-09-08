@@ -22,7 +22,7 @@ export default function WorkPage() {
             <h1 className="max-w-5xl text-[clamp(54px,8.5vw,124px)] font-semibold leading-[.88] tracking-[-.075em]">Products made to <em className="font-serif font-normal text-[#ff5c45]">move.</em></h1>
             <div className="border-l border-white/20 pl-6">
               <p className="text-[16px] leading-7 text-white/60">A selection of mobile applications, AI-powered products, and purposeful digital experiences designed and engineered by CoDrift Labs.</p>
-              <p className="mt-7 font-mono text-[10px] uppercase tracking-[.12em] text-[#c6ff43]">12 projects / One focused team</p>
+              <p className="mt-7 font-mono text-[10px] uppercase tracking-[.12em] text-[#c6ff43]">{projects.length} projects / One focused team</p>
             </div>
           </div>
         </div>
@@ -31,7 +31,7 @@ export default function WorkPage() {
       <section className="mx-auto max-w-[1280px] px-5 py-14 md:px-8 md:py-20">
         <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
           {projects.map((project, index) => (
-            <article key={project.title} className="group flex min-w-0 flex-col transition-transform duration-300 hover:-translate-y-1">
+            <article key={project.title} className="group flex min-w-0 flex-col [content-visibility:auto] [contain-intrinsic-size:auto_430px] transition-transform duration-300 hover:-translate-y-1">
               <div className="relative aspect-[16/10] overflow-hidden border border-black/15 bg-[#e7e3da]">
                 <Image
                   src={project.image}
@@ -39,7 +39,7 @@ export default function WorkPage() {
                   width={project.width}
                   height={project.height}
                   sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 400px"
-                  priority={index === 0}
+                  loading="lazy"
                   className="h-full w-full object-contain transition-transform duration-700 ease-out group-hover:scale-[1.025]"
                 />
                 <span className="absolute right-3 top-3 grid size-9 place-items-center bg-[#0a0d14]/90 font-mono text-[8px] font-semibold text-white backdrop-blur">{String(index + 1).padStart(2, "0")}</span>
