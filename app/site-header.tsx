@@ -20,7 +20,7 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
   const homeHref = current === "home" ? "#top" : "/";
 
   return (
-    <header className={`${current === "home" ? "fixed lg:absolute" : "sticky"} inset-x-0 top-0 z-50 h-[74px] w-full border-b border-ink/10 bg-paper/95 backdrop-blur-xl lg:h-[86px]`}>
+    <header className={`${current === "home" ? "fixed lg:absolute" : "sticky"} inset-x-0 top-0 z-50 h-[64px] w-full border-b border-ink/10 bg-paper/95 backdrop-blur-xl lg:h-[72px]`}>
       <div className="mx-auto flex h-full w-full max-w-[1440px] items-center px-4 sm:px-5 lg:px-[5vw]">
         <Link className="inline-flex min-w-0 items-center gap-2.5 whitespace-nowrap text-[15px] font-bold tracking-[-.04em] sm:gap-3 sm:text-lg" href={homeHref} aria-label="CoDrift Labs home">
           <BrandMark />
