@@ -20,20 +20,25 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
   const homeHref = current === "home" ? "#top" : "/";
 
   return (
-    <header className={`${current === "home" ? "fixed lg:absolute" : "sticky"} inset-x-0 top-0 z-50 h-[64px] w-full border-b border-ink/10 bg-paper/95 backdrop-blur-xl lg:h-[72px]`}>
-      <div className="mx-auto flex h-full w-full max-w-[1440px] items-center px-4 sm:px-5 lg:px-[5vw]">
-        <Link className="inline-flex min-w-0 items-center gap-2.5 whitespace-nowrap text-[15px] font-bold tracking-[-.04em] sm:gap-3 sm:text-lg" href={homeHref} aria-label="CoDrift Labs home">
-          <BrandMark />
+    <header className={`${current === "home" ? "fixed lg:absolute" : "sticky"} inset-x-0 top-0 z-50 w-full border-b border-ink/10 bg-paper/90 backdrop-blur-xl`}>
+      <div className="mx-auto flex h-[70px] w-full max-w-[1440px] items-center px-4 sm:px-5 lg:h-[78px] lg:px-[5vw]">
+        <Link className="group inline-flex min-w-0 items-center gap-2.5 whitespace-nowrap text-[15px] font-bold tracking-[-.04em] sm:gap-3 sm:text-lg" href={homeHref} aria-label="CoDrift Labs home">
+          <span className="grid size-8 place-items-center bg-ink text-coral transition-transform duration-300 group-hover:rotate-[-8deg] sm:size-9">
+            <BrandMark className="size-5" />
+          </span>
           <span>CoDrift Labs</span>
         </Link>
 
-        <nav className="ml-auto hidden items-center gap-8 text-[13px] font-semibold lg:flex" aria-label="Primary navigation">
+        <nav className="ml-auto hidden items-center gap-1 rounded-full border border-ink/10 bg-cream/70 p-1 text-[12px] font-semibold lg:flex" aria-label="Primary navigation">
           {navigation.map((item) => (
-            <Link className={`transition-colors hover:text-coral ${current === "work" && item.href === "/work" ? "text-coral" : ""}`} href={item.href} key={item.label}>{item.label}</Link>
+            <Link className={`rounded-full px-4 py-2 transition-colors hover:bg-paper hover:text-coral ${current === "work" && item.href === "/work" ? "bg-ink text-white hover:bg-ink hover:text-white" : ""}`} href={item.href} key={item.label}>{item.label}</Link>
           ))}
         </nav>
 
-        <Link className="ml-8 hidden min-h-[43px] items-center justify-center gap-3 bg-ink px-5 text-[11px] font-bold uppercase tracking-[.06em] text-white transition-colors hover:bg-coral lg:inline-flex" href="/#contact">Start a project <span aria-hidden="true">↗</span></Link>
+        <div className="ml-6 hidden items-center gap-4 lg:flex">
+          <span className="flex items-center gap-2 font-mono text-[9px] font-semibold uppercase tracking-[.08em] text-muted"><i className="size-1.5 rounded-full bg-lime" /> Open for work</span>
+          <Link className="inline-flex min-h-[44px] items-center justify-center gap-3 bg-coral px-5 text-[11px] font-bold uppercase tracking-[.06em] text-white transition-colors hover:bg-ink" href="/#contact">Start a project <span aria-hidden="true">↗</span></Link>
+        </div>
 
         <button
           className="ml-auto grid size-10 place-content-center gap-1.5 border border-line transition-colors hover:border-coral sm:size-[42px] lg:hidden"

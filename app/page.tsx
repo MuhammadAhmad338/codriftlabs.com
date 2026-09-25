@@ -179,7 +179,7 @@ export default function Home() {
       <SiteHeader />
 
       <section
-        className="relative grid min-h-0 grid-cols-1 gap-[42px] overflow-hidden bg-paper px-5 pt-[145px] [background-image:linear-gradient(90deg,rgba(10,13,20,.045)_1px,transparent_1px),linear-gradient(rgba(10,13,20,.045)_1px,transparent_1px)] [background-size:42px_42px] md:gap-[60px] md:px-[6vw] lg:min-h-[790px] lg:grid-cols-[minmax(0,1.05fr)_minmax(380px,.95fr)] lg:grid-rows-[1fr_auto] lg:pt-[190px]"
+        className="relative grid min-h-0 grid-cols-1 gap-[42px] overflow-hidden bg-paper px-5 pt-[135px] [background-image:linear-gradient(90deg,rgba(10,13,20,.045)_1px,transparent_1px),linear-gradient(rgba(10,13,20,.045)_1px,transparent_1px)] [background-size:42px_42px] md:gap-[60px] md:px-[6vw] lg:min-h-[810px] lg:grid-cols-[minmax(0,1.05fr)_minmax(380px,.95fr)] lg:grid-rows-[1fr_auto] lg:pt-[185px]"
         id="top"
       >
         <div className="absolute inset-x-0 top-[74px] h-px bg-ink/10 lg:top-[86px]" />
@@ -187,7 +187,7 @@ export default function Home() {
         <div className="z-10 max-w-[700px] self-center animate-reveal motion-reduce:animate-none">
           <div className="mb-7 inline-flex items-center gap-2 font-mono text-[11px] font-semibold uppercase tracking-[.09em]">
             <span className="size-[7px] rounded-full bg-coral shadow-[0_0_0_5px_rgba(255,92,69,.13)]" />
-            Now taking on Q4 projects
+            Independent product studio / 2026
           </div>
           <h1 className="max-w-[850px] text-[clamp(51px,15.5vw,75px)] leading-[.92] font-semibold tracking-[-.074em] md:text-[clamp(56px,11vw,88px)] lg:text-[clamp(58px,7vw,108px)]">
             We build the software behind{" "}
@@ -212,7 +212,7 @@ export default function Home() {
           </div>
         </div>
         <div
-          className="relative z-10 min-h-[390px] self-center overflow-hidden border border-ink/20 bg-cream/75 animate-reveal [animation-delay:.12s] motion-reduce:animate-none md:min-h-[480px] lg:min-h-[510px]"
+          className="relative z-10 min-h-[390px] self-center overflow-hidden border border-ink/20 bg-cream/75 shadow-[14px_14px_0_rgba(10,13,20,.06)] animate-reveal [animation-delay:.12s] motion-reduce:animate-none md:min-h-[480px] lg:min-h-[510px]"
           aria-label="Connected AI systems illustration"
         >
           <div className="absolute inset-x-0 top-0 z-10 flex h-11 items-center justify-between border-b border-ink/15 px-4 font-mono text-[8px] tracking-[.12em]">
@@ -236,6 +236,10 @@ export default function Home() {
               CORE
             </small>
           </div>
+          <div className="absolute top-[15%] right-[8%] border border-ink/15 bg-white/80 px-3 py-2.5 shadow-[5px_5px_0_rgba(10,13,20,.06)] backdrop-blur-sm">
+            <span className="block font-mono text-[7px] font-semibold uppercase tracking-[.12em] text-muted">Signal strength</span>
+            <strong className="mt-1 block text-lg leading-none tracking-[-.06em]">98.7%</strong>
+          </div>
           <div className="absolute top-[24%] left-[4%] bg-cream px-2 py-2 font-mono text-[7px] font-semibold tracking-[.08em] shadow-[5px_5px_0_rgba(10,13,20,.07)] sm:top-[26%] sm:left-[8%] sm:px-3 sm:text-[8px]">
             <span className="mr-2 text-coral">01</span>PRODUCT
           </div>
@@ -244,6 +248,10 @@ export default function Home() {
           </div>
           <div className="absolute bottom-[20%] left-[4%] bg-cream px-2 py-2 font-mono text-[7px] font-semibold tracking-[.08em] shadow-[5px_5px_0_rgba(10,13,20,.07)] sm:bottom-[22%] sm:left-[11%] sm:px-3 sm:text-[8px]">
             <span className="mr-2 text-coral">03</span>INTELLIGENCE
+          </div>
+          <div className="absolute right-[5%] bottom-[19%] border border-ink/15 bg-ink px-3 py-2.5 text-white shadow-[5px_5px_0_rgba(10,13,20,.1)] sm:right-[9%] sm:bottom-[22%]">
+            <span className="block font-mono text-[7px] font-semibold uppercase tracking-[.12em] text-white/45">Active flows</span>
+            <strong className="mt-1 block text-lg leading-none tracking-[-.06em] text-lime">24 / 24</strong>
           </div>
           <div className="absolute inset-x-0 bottom-0 flex h-11 items-center justify-between border-t border-ink/15 px-5 font-mono text-[7px] font-semibold tracking-[.12em] text-muted">
             <span>DESIGN</span>

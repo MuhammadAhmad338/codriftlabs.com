@@ -29,6 +29,12 @@ export default function WorkPage() {
       </section>
 
       <section className="mx-auto max-w-[1280px] px-5 py-14 md:px-8 md:py-20">
+        <div className="mb-9 flex flex-wrap items-center justify-between gap-4 border-b border-black/10 pb-5 font-mono text-[9px] font-semibold uppercase tracking-[.11em] text-[#686b70]">
+          <span>Selected capabilities</span>
+          <div className="flex flex-wrap gap-2">
+            {['Product', 'AI systems', 'Mobile', 'Platforms'].map((label) => <span className="border border-black/15 bg-[#fffdf8] px-3 py-2" key={label}>{label}</span>)}
+          </div>
+        </div>
         <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
           {projects.map((project, index) => (
             <article key={project.title} className="group flex min-w-0 flex-col [content-visibility:auto] [contain-intrinsic-size:auto_430px] transition-transform duration-300 hover:-translate-y-1">
