@@ -15,7 +15,7 @@ export default function WorkPage() {
       <SiteHeader current="work" />
 
       {/* Hero */}
-      <section className="px-6 lg:px-10 pt-28 lg:pt-36 pb-14 max-w-7xl mx-auto">
+      <section className="px-6 lg:px-10 pt-36 sm:pt-40 lg:pt-44 pb-14 max-w-7xl mx-auto">
         <div className="max-w-4xl">
           <span className="text-xs font-mono uppercase tracking-widest text-gray-400">
             Selected work / 2023 — 2026
@@ -31,7 +31,7 @@ export default function WorkPage() {
       </section>
 
       {/* Filter Tags */}
-      <section className="px-6 lg:px-10 max-w-7xl mx-auto pb-10">
+      <section className="px-6 lg:px-10 max-w-7xl mx-auto pb-12 sm:pb-14">
         <div className="flex flex-wrap items-center gap-2">
           {["All", "Mobile App", "Web App", "AI", "Product Design"].map((label) => (
             <span
@@ -45,7 +45,7 @@ export default function WorkPage() {
       </section>
 
       {/* Projects Grid */}
-      <section className="px-6 lg:px-10 pb-20 max-w-7xl mx-auto">
+      <section className="px-6 lg:px-10 pb-24 sm:pb-28 max-w-7xl mx-auto">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {projects.map((project) => (
             <div
@@ -92,7 +92,7 @@ export default function WorkPage() {
       </section>
 
       {/* CTA */}
-      <section className="px-6 lg:px-10 pb-16 max-w-7xl mx-auto">
+      <section className="px-6 lg:px-10 pb-20 sm:pb-24 max-w-7xl mx-auto">
         <div className="rounded-3xl bg-[#111317] text-white p-10 lg:p-16 text-center">
           <h2 className="font-heading text-3xl lg:text-5xl tracking-[-0.04em]">
             Your idea could be next
@@ -125,7 +125,7 @@ export default function WorkPage() {
       </section>
 
       {/* Footer */}
-      <footer className="px-6 lg:px-10 py-10 max-w-7xl mx-auto border-t border-black/[0.06]">
+      <footer className="px-6 lg:px-10 py-12 sm:py-16 max-w-7xl mx-auto border-t border-black/[0.06]">
         <div className="flex flex-col md:flex-row justify-between items-start gap-8">
           <div>
             <span className="font-semibold text-sm text-[#111111] tracking-tight">

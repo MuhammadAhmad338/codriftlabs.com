@@ -120,7 +120,7 @@ export default function Home() {
       {/* ========================================================================= */}
       {/* 1. HERO SECTION */}
       {/* ========================================================================= */}
-      <section className="relative z-10 pt-28 lg:pt-36 pb-12 px-6 lg:px-10 max-w-7xl mx-auto">
+      <section className="relative z-10 pt-36 sm:pt-40 lg:pt-44 pb-12 px-6 lg:px-10 max-w-7xl mx-auto">
         <div className="max-w-4xl">
           {/* Subtle Badge */}
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-black/[0.08] bg-white/80 px-3 sm:px-4 py-1.5 text-[11px] sm:text-xs font-medium text-gray-700 backdrop-blur-xs shadow-xs">
@@ -245,7 +245,7 @@ export default function Home() {
       {/* ========================================================================= */}
       {/* 2. MANIFESTO / STATEMENT SECTION (World Labs Section 2) */}
       {/* ========================================================================= */}
-      <section id="about" className="relative z-10 px-6 lg:px-10 py-16 lg:py-24 max-w-7xl mx-auto">
+      <section id="about" className="relative z-10 px-6 lg:px-10 py-20 sm:py-24 lg:py-28 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Left Column: Real Software Product Preview Card instead of heavy illustration */}
           <div className="lg:col-span-5 relative min-h-[380px] lg:min-h-full rounded-2xl overflow-hidden border border-black/[0.08] bg-white p-6 card-shadow-light flex flex-col justify-between">
@@ -357,7 +357,7 @@ export default function Home() {
       {/* ========================================================================= */}
       {/* 4. DARK SECTION: FEATURED WORK & PRODUCTS (World Labs Section 4) */}
       {/* ========================================================================= */}
-      <section id="featured-work" className="relative z-10 bg-[#111317] text-white py-20 lg:py-32">
+      <section id="featured-work" className="relative z-10 bg-[#111317] text-white py-24 sm:py-28 lg:py-32">
         <div className="px-6 lg:px-10 max-w-7xl mx-auto">
           {/* Section Header */}
           <div className="max-w-3xl mb-16">
@@ -528,7 +528,7 @@ export default function Home() {
       {/* ========================================================================= */}
       {/* 5. SERVICES BREAKDOWN: WHAT WE BUILD */}
       {/* ========================================================================= */}
-      <section className="relative z-10 px-6 lg:px-10 py-20 lg:py-28 max-w-7xl mx-auto border-t border-black/[0.06]">
+      <section className="relative z-10 px-6 lg:px-10 py-24 sm:py-28 lg:py-32 max-w-7xl mx-auto border-t border-black/[0.06]">
         <div className="max-w-3xl mb-14">
           <span className="text-xs font-mono uppercase tracking-widest text-gray-400">
             End-To-End Development
@@ -580,7 +580,7 @@ export default function Home() {
       {/* ========================================================================= */}
       {/* 6. ENGINEERING & INSIGHTS (Clean Cards without heavy illustrations) */}
       {/* ========================================================================= */}
-      <section id="research" className="relative z-10 px-6 lg:px-10 py-20 lg:py-28 max-w-7xl mx-auto border-t border-black/[0.06]">
+      <section id="research" className="relative z-10 px-6 lg:px-10 py-24 sm:py-28 lg:py-32 max-w-7xl mx-auto border-t border-black/[0.06]">
         <div className="mb-14 text-center">
           <span className="text-xs font-mono uppercase tracking-widest text-gray-400">
             Technical Publications
@@ -650,7 +650,7 @@ export default function Home() {
       {/* ========================================================================= */}
       {/* 7. CONTACT SECTION */}
       {/* ========================================================================= */}
-      <section id="contact" className="relative z-10 px-6 lg:px-10 py-16 lg:py-24 max-w-4xl mx-auto">
+      <section id="contact" className="relative z-10 px-6 lg:px-10 py-20 sm:py-24 lg:py-28 max-w-4xl mx-auto">
         <div className="rounded-3xl border border-black/[0.08] bg-white p-8 lg:p-14 card-shadow-light">
           <div className="mb-8">
             <span className="text-xs font-mono uppercase tracking-widest text-gray-400">
