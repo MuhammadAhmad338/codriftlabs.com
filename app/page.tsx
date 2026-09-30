@@ -123,9 +123,10 @@ export default function Home() {
       <section className="relative z-10 pt-28 lg:pt-36 pb-12 px-6 lg:px-10 max-w-7xl mx-auto">
         <div className="max-w-4xl">
           {/* Subtle Badge */}
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-black/[0.08] bg-white/80 px-4 py-1.5 text-xs font-medium text-gray-700 backdrop-blur-xs shadow-xs">
-            <span className="size-2 rounded-full bg-blue-600 animate-pulse" />
-            <span>Software Development • Web • Mobile • Cloud • AI</span>
+          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-black/[0.08] bg-white/80 px-3 sm:px-4 py-1.5 text-[11px] sm:text-xs font-medium text-gray-700 backdrop-blur-xs shadow-xs">
+            <span className="size-2 shrink-0 rounded-full bg-blue-600 animate-pulse" />
+            <span className="hidden sm:inline">Software Development • Web • Mobile • Cloud • AI</span>
+            <span className="sm:hidden">Web • Mobile • Cloud • AI</span>
           </div>
 
           {/* Grand World Labs Editorial Typography */}
@@ -185,12 +186,12 @@ export default function Home() {
             </div>
 
             {/* Interactive Tab Switcher */}
-            <div className="flex items-center gap-1.5 rounded-full bg-gray-100 p-1">
+            <div className="flex items-center gap-1.5 rounded-full bg-gray-100 p-1 overflow-x-auto max-w-full no-scrollbar">
               {heroScreens.map((screen, idx) => (
                 <button
                   key={screen.id}
                   onClick={() => setActiveHeroTab(idx)}
-                  className={`rounded-full px-3.5 py-1 text-xs font-medium transition-all ${
+                  className={`shrink-0 rounded-full px-3 sm:px-3.5 py-1 text-[11px] sm:text-xs font-medium transition-all ${
                     activeHeroTab === idx
                       ? "bg-white text-black shadow-xs"
                       : "text-gray-600 hover:text-black"
@@ -297,7 +298,7 @@ export default function Home() {
               </p>
 
               {/* 4 Feature Badges */}
-              <div className="mt-8 grid grid-cols-2 gap-4">
+              <div className="mt-8 grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 gap-3 sm:gap-4">
                 <div className="rounded-xl border border-black/6 bg-gray-50/70 p-4">
                   <h4 className="text-sm font-semibold text-gray-900">Web Platforms</h4>
                   <p className="text-xs text-gray-500 mt-1">Next.js, React, SaaS, high-speed APIs</p>
@@ -670,7 +671,7 @@ export default function Home() {
       {/* 8. ICONIC COBALT BLUE CTA (World Labs inspired, clean without heavy illustration) */}
       {/* ========================================================================= */}
       <section className="relative z-10 px-6 lg:px-10 pb-8 pt-10 max-w-7xl mx-auto">
-        <div className="relative min-h-[440px] lg:min-h-[500px] w-full rounded-3xl overflow-hidden bg-[#2a679c] flex flex-col justify-between p-8 lg:p-14 text-white shadow-2xl">
+        <div className="relative min-h-[440px] lg:min-h-[500px] w-full rounded-3xl overflow-hidden bg-[#2a679c] flex flex-col justify-between p-5 sm:p-8 lg:p-14 text-white shadow-2xl">
           {/* Subtle Radiant Glow in Center */}
           <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_50%_40%,rgba(147,197,253,0.35)_0%,rgba(42,103,156,0)_70%)]" />
 
@@ -680,7 +681,7 @@ export default function Home() {
               APPS • WEB • CLOUD • AI SOLUTIONS
             </span>
 
-            <h2 className="font-heading text-4xl sm:text-5xl lg:text-7xl tracking-[-0.04em] leading-[1.08] text-white">
+            <h2 className="font-heading text-3xl sm:text-5xl lg:text-7xl tracking-[-0.04em] leading-[1.08] text-white">
               Build the future
               <br />
               with Codrift
@@ -712,7 +713,7 @@ export default function Home() {
           {/* Left Navigation Stack inside the Blue Container */}
           <div className="relative z-20 mt-auto pt-16">
             <div className="flex flex-col sm:flex-row justify-between items-end gap-8 border-t border-white/15 pt-6">
-              <nav className="flex flex-wrap gap-6 font-sans text-sm text-white/90">
+              <nav className="flex flex-wrap gap-x-5 gap-y-2.5 sm:gap-6 font-sans text-xs sm:text-sm text-white/90">
                 <a href="#about" className="hover:text-white transition-colors">
                   About
                 </a>

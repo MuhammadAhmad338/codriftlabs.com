@@ -18,20 +18,21 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
     <header className="fixed inset-x-0 top-0 z-50 w-full transition-all">
       {/* Top Announcement Banner (World Labs signature) */}
       {bannerVisible && (
-        <div className="relative z-50 flex items-center justify-center gap-3 bg-[#111317] px-4 py-2.5 text-xs text-white">
-          <span className="font-normal text-gray-200">
-            Codrift Labs introduces Next-Gen Autonomous System Synthesis
+        <div className="relative z-50 flex items-center justify-center gap-2 sm:gap-3 bg-[#111317] px-10 sm:px-4 py-2.5 text-[11px] sm:text-xs text-white">
+          <span className="font-normal text-gray-200 text-center leading-snug">
+            <span className="hidden sm:inline">Codrift Labs introduces Next-Gen Autonomous System Synthesis</span>
+            <span className="sm:hidden">Next-Gen Autonomous System Synthesis</span>
           </span>
           <a
             href="#research"
-            className="inline-flex items-center rounded-full bg-white px-3 py-0.5 text-xs font-medium text-black transition-all hover:bg-gray-100"
+            className="shrink-0 inline-flex items-center rounded-full bg-white px-2.5 sm:px-3 py-0.5 text-[11px] sm:text-xs font-medium text-black transition-all hover:bg-gray-100"
           >
             Learn more
           </a>
           <button
             onClick={() => setBannerVisible(false)}
             aria-label="Close notification"
-            className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
+            className="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
           >
             ✕
           </button>

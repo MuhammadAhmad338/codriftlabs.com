@@ -167,18 +167,18 @@ export function MultimodalShowcase() {
         </div>
 
         {/* Right Side: High-Detail Image & Project Preview Frame */}
-        <div className="relative w-full lg:w-[55%] min-h-[400px] lg:min-h-[480px] rounded-2xl border border-black/[0.08] bg-[#fdfdfd] p-5 lg:p-7 card-shadow-light flex flex-col justify-between overflow-hidden">
+        <div className="relative w-full lg:w-[55%] min-h-[360px] sm:min-h-[400px] lg:min-h-[480px] rounded-2xl border border-black/[0.08] bg-[#fdfdfd] p-4 sm:p-5 lg:p-7 card-shadow-light flex flex-col justify-between overflow-hidden">
           {/* Top Card Bar */}
           <div className="flex items-center justify-between border-b border-black/[0.06] pb-3 mb-4">
             <div className="flex items-center gap-2">
               <span className="size-2.5 rounded-full bg-red-400" />
               <span className="size-2.5 rounded-full bg-amber-400" />
               <span className="size-2.5 rounded-full bg-green-400" />
-              <span className="ml-2 font-mono text-[11px] text-gray-500 uppercase tracking-wider">
+              <span className="ml-2 font-mono text-[11px] text-gray-500 uppercase tracking-wider hidden sm:inline">
                 codrift://showcase/{current.id}
               </span>
             </div>
-            <span className="rounded-full bg-black/5 px-2.5 py-0.5 font-mono text-[10px] text-gray-600">
+            <span className="rounded-full bg-black/5 px-2.5 py-0.5 font-mono text-[10px] text-gray-600 hidden xs:inline sm:inline">
               {current.badge}
             </span>
           </div>
@@ -212,10 +212,10 @@ export function MultimodalShowcase() {
           </div>
 
           {/* Bottom Card Footer with Metrics & Stack */}
-          <div className="mt-4 pt-3 border-t border-black/[0.06] flex items-center justify-between text-xs text-gray-600">
-            <div className="flex items-center gap-3">
+          <div className="mt-4 pt-3 border-t border-black/[0.06] flex flex-wrap items-center justify-between gap-2 text-xs text-gray-600">
+            <div className="flex flex-wrap items-center gap-2 sm:gap-3">
               {current.metrics.map((m) => (
-                <span key={m} className="font-mono text-[11px] text-gray-700 flex items-center gap-1">
+                <span key={m} className="font-mono text-[10px] sm:text-[11px] text-gray-700 flex items-center gap-1">
                   <span className="size-1 rounded-full bg-blue-600" />
                   {m}
                 </span>
