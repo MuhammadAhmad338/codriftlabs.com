@@ -1,5 +1,4 @@
-"use client";
-
+"use client"
 import Link from "next/link";
 import { useState } from "react";
 import { BrandMark } from "./brand-mark";
@@ -20,8 +19,12 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
       {bannerVisible && (
         <div className="relative z-50 flex items-center justify-center gap-2 sm:gap-3 bg-[#111317] px-10 sm:px-4 py-2.5 text-[11px] sm:text-xs text-white">
           <span className="font-normal text-gray-200 text-center leading-snug">
-            <span className="hidden sm:inline">Codrift Labs introduces Next-Gen Autonomous System Synthesis</span>
-            <span className="sm:hidden">Next-Gen Autonomous System Synthesis</span>
+            <span className="hidden sm:inline">
+              Helping Businesses Build Web, Mobile, SaaS and Cloud Solutions
+            </span>
+            <span className="sm:hidden">
+              Full Stack Developer | Web, Mobile, SaaS & Cloud
+            </span>
           </span>
           <a
             href="#research"
