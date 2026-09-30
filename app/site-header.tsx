@@ -12,6 +12,9 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
 
   const [bannerVisible, setBannerVisible] = useState(true);
   const homeHref = current === "home" ? "#top" : "/";
+  const sectionHref = (section: string) =>
+    current === "home" ? `#${section}` : `/#${section}`;
+  const workHref = current === "work" ? "/work" : "#featured-work";
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 w-full transition-all">
@@ -23,11 +26,11 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
               Helping Businesses Build Web, Mobile, SaaS and Cloud Solutions
             </span>
             <span className="sm:hidden">
-              Full Stack Developer | Web, Mobile, SaaS & Cloud
+              Helping Businesses Build Web, Mobile, SaaS & Cloud Solutions
             </span>
           </span>
           <a
-            href="#research"
+            href={sectionHref("research")}
             className="shrink-0 inline-flex items-center rounded-full bg-white px-2.5 sm:px-3 py-0.5 text-[11px] sm:text-xs font-medium text-black transition-all hover:bg-gray-100"
           >
             Learn more
@@ -58,31 +61,31 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
           {/* Desktop Nav Links */}
           <div className="hidden items-center gap-8 lg:flex">
             <Link
-              href="#about"
+              href={sectionHref("about")}
               className="text-sm font-normal text-[#555c66] transition-colors hover:text-[#111111]"
             >
               About
             </Link>
             <Link
-              href="#services"
+              href={sectionHref("services")}
               className="text-sm font-normal text-[#555c66] transition-colors hover:text-[#111111]"
             >
               Services
             </Link>
             <Link
-              href="#featured-work"
+              href={workHref}
               className="text-sm font-normal text-[#555c66] transition-colors hover:text-[#111111]"
             >
               Work
             </Link>
             <Link
-              href="#research"
+              href={sectionHref("research")}
               className="text-sm font-normal text-[#555c66] transition-colors hover:text-[#111111]"
             >
               Insights
             </Link>
             <Link
-              href="#contact"
+              href={sectionHref("contact")}
               className="text-sm font-normal text-[#555c66] transition-colors hover:text-[#111111]"
             >
               Contact
@@ -92,7 +95,7 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
           {/* Desktop Right CTA Button */}
           <div className="hidden items-center lg:flex">
             <Link
-              href="#contact"
+              href={sectionHref("contact")}
               className="inline-flex items-center justify-center rounded-full bg-[#111111] px-5 py-2.5 text-xs font-medium text-white transition-all hover:bg-black/80 active:scale-98"
             >
               Start a Project
@@ -137,42 +140,42 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
             <div className="flex flex-col gap-4">
               <Link
                 className="text-base font-medium text-gray-800 hover:text-black"
-                href="#about"
+                href={sectionHref("about")}
                 onClick={() => setMenuOpen(false)}
               >
                 About
               </Link>
               <Link
                 className="text-base font-medium text-gray-800 hover:text-black"
-                href="#services"
+                href={sectionHref("services")}
                 onClick={() => setMenuOpen(false)}
               >
                 Services
               </Link>
               <Link
                 className="text-base font-medium text-gray-800 hover:text-black"
-                href="#featured-work"
+                href={workHref}
                 onClick={() => setMenuOpen(false)}
               >
                 Work
               </Link>
               <Link
                 className="text-base font-medium text-gray-800 hover:text-black"
-                href="#research"
+                href={sectionHref("research")}
                 onClick={() => setMenuOpen(false)}
               >
                 Insights
               </Link>
               <Link
                 className="text-base font-medium text-gray-800 hover:text-black"
-                href="#contact"
+                href={sectionHref("contact")}
                 onClick={() => setMenuOpen(false)}
               >
                 Contact
               </Link>
               <Link
                 className="mt-2 inline-flex items-center justify-center rounded-full bg-[#111111] px-5 py-3 text-sm font-medium text-white"
-                href="#contact"
+                href={sectionHref("contact")}
                 onClick={() => setMenuOpen(false)}
               >
                 Start a Project →
