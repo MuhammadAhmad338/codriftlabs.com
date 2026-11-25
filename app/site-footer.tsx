@@ -108,7 +108,11 @@ export function SiteFooter({ current = "home" }: SiteFooterProps) {
 
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-6 text-xs sm:flex-row lg:px-10">
-          <span>© {new Date().getFullYear()} CoDrift Labs. All rights reserved.</span>
+          <span>
+            © {new Date().getFullYear()} CoDrift Labs. All rights reserved.
+            <span aria-hidden="true" className="mx-2 text-slate-600">·</span>
+            <Link href="/privacy" className="transition-colors hover:text-white">Privacy policy</Link>
+          </span>
           <span className="text-slate-500">Web · Mobile · Cloud · AI</span>
         </div>
       </div>

@@ -7,7 +7,7 @@ import { industries } from "./site-data";
 import { servicePages } from "./services-data";
 import { ServiceIcon } from "./services/illustrations";
 
-export type PageKey = "home" | "work" | "services" | "industries" | "about" | "contact";
+export type PageKey = "home" | "work" | "services" | "industries" | "about" | "contact" | "privacy";
 
 type SiteHeaderProps = {
   current?: PageKey;

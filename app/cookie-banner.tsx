@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useSyncExternalStore } from "react";
 
 const STORAGE_KEY = "codrift-cookie-consent";
@@ -40,6 +41,26 @@ function saveConsent(value: CookieConsent) {
   window.dispatchEvent(new Event(CHANGE_EVENT));
 }
 
+/** Clear the saved choice so the banner shows again. */
+export function resetCookieConsent() {
+  try {
+    window.localStorage.removeItem(STORAGE_KEY);
+  } catch {
+    // ignore
+  }
+  window.dispatchEvent(new Event(CHANGE_EVENT));
+}
+
+export function CookieSettingsButton({ className = "" }: { className?: string }) {
+  const consent = useCookieConsent();
+  return (
+    <button type="button" onClick={resetCookieConsent} className={className}>
+      Change cookie preferences
+      {consent ? <span className="ml-1 text-slate-500">(currently {consent})</span> : null}
+    </button>
+  );
+}
+
 export function CookieBanner() {
   const consent = useCookieConsent();
 
@@ -56,7 +77,11 @@ export function CookieBanner() {
         <p className="font-display text-base font-semibold">We value your privacy</p>
         <p className="mt-1.5 text-sm leading-relaxed text-slate-300">
           We use essential cookies to make this site work, and optional cookies to understand how it&apos;s used so we
-          can improve it. You can accept or decline the optional ones.
+          can improve it. You can accept or decline the optional ones. Read our{" "}
+          <Link href="/privacy" className="font-medium text-white underline underline-offset-2 hover:text-blue-300">
+            privacy policy
+          </Link>
+          .
         </p>
       </div>
       <div className="mt-4 flex shrink-0 gap-2 sm:mt-0">
