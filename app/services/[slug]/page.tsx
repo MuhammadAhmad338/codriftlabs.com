@@ -120,7 +120,7 @@ export default async function ServiceDetailPage({ params }: Props) {
           <span aria-hidden="true" className="absolute left-0 right-0 top-7 hidden h-px bg-gradient-to-r from-transparent via-[#2563eb]/30 to-transparent md:block" />
           {deliverySteps.map((step, i) => (
             <Reveal as="li" key={step.title} delay={i * 100} className="relative text-center">
-              <span className="relative mx-auto grid size-14 place-content-center rounded-full bg-brand-gradient font-display text-lg font-extrabold text-white shadow-[0_12px_30px_-10px_rgba(79,70,229,0.6)]">
+              <span className="relative mx-auto grid size-14 place-content-center rounded-full bg-brand-gradient font-display text-lg font-extrabold text-white shadow-[0_12px_30px_-10px_rgba(37, 99, 235,0.6)]">
                 {i + 1}
               </span>
               <h3 className="mt-5 font-display text-lg font-bold">{step.title}</h3>

@@ -101,7 +101,7 @@ export default function Home() {
           <div>
             <SectionHeading
               eyebrow="Who we are"
-              title={<>From digital idea to <span className="bg-gradient-to-r from-[#2563eb] to-[#7c3aed] bg-clip-text text-transparent">AI-powered advantage</span></>}
+              title={<>From digital idea to <span className="bg-gradient-to-r from-[#2563eb] to-[#0ea5e9] bg-clip-text text-transparent">AI-powered advantage</span></>}
               body="CoDrift Labs partners with fast-growing startups and businesses to architect, design and deploy full-lifecycle software — from SaaS web platforms and offline-first mobile apps to automated AI agent pipelines."
             />
             <Reveal delay={100} className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -286,9 +286,9 @@ export default function Home() {
             {engagementSteps.map((step, i) => (
               <Reveal as="li" key={step.title} delay={i * 100} className="relative text-center">
                 {i < engagementSteps.length - 1 && (
-                  <span aria-hidden="true" className="absolute left-[calc(50%+48px)] top-8 hidden h-px w-[calc(100%-96px)] bg-gradient-to-r from-[#2563eb]/40 to-[#7c3aed]/40 md:block" />
+                  <span aria-hidden="true" className="absolute left-[calc(50%+48px)] top-8 hidden h-px w-[calc(100%-96px)] bg-gradient-to-r from-[#2563eb]/40 to-[#0ea5e9]/40 md:block" />
                 )}
-                <span className="mx-auto grid size-16 place-content-center rounded-full bg-brand-gradient font-display text-xl font-extrabold text-white shadow-[0_12px_30px_-10px_rgba(79,70,229,0.6)]">
+                <span className="mx-auto grid size-16 place-content-center rounded-full bg-brand-gradient font-display text-xl font-extrabold text-white shadow-[0_12px_30px_-10px_rgba(37, 99, 235,0.6)]">
                   {i + 1}
                 </span>
                 <h3 className="mt-6 font-display text-xl font-bold">{step.title}</h3>

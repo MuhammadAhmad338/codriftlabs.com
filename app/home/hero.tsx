@@ -24,7 +24,7 @@ const slides: Slide[] = [
     tags: ["Product Development", "AI Engineering", "Cloud & DevOps"],
     cta: { label: "Let's connect", href: "/contact" },
     visual: "web",
-    glow: ["rgba(37,99,235,0.45)", "rgba(124,58,237,0.35)"],
+    glow: ["rgba(37,99,235,0.45)", "rgba(14, 165, 233,0.35)"],
     nav: "Software engineering partner",
   },
   {
@@ -33,7 +33,7 @@ const slides: Slide[] = [
     body: "Custom AI agents, LLM integrations and RAG pipelines grounded in your data — built with production-grade safeguards.",
     cta: { label: "Learn more", href: "/services/ai-solutions" },
     visual: "ai",
-    glow: ["rgba(124,58,237,0.5)", "rgba(236,72,153,0.25)"],
+    glow: ["rgba(14, 165, 233,0.5)", "rgba(59, 130, 246,0.25)"],
     nav: "AI solutions",
   },
   {
@@ -152,7 +152,7 @@ export function Hero() {
           <div className="hero-in mt-10 flex flex-wrap items-center gap-4 [animation-delay:380ms]">
             <Link
               href={slide.cta.href}
-              className="group inline-flex items-center gap-3 rounded-full bg-brand-gradient px-8 py-4 text-sm font-bold uppercase tracking-[0.12em] text-white shadow-[0_14px_40px_-12px_rgba(79,70,229,0.8)] transition-transform hover:-translate-y-0.5"
+              className="group inline-flex items-center gap-3 rounded-full bg-brand-gradient px-8 py-4 text-sm font-bold uppercase tracking-[0.12em] text-white shadow-[0_14px_40px_-12px_rgba(37, 99, 235,0.8)] transition-transform hover:-translate-y-0.5"
             >
               {slide.cta.label}
               <svg className="size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -187,7 +187,7 @@ export function Hero() {
                     <span
                       key={`p-${index}`}
                       onAnimationEnd={autoNext}
-                      className="slide-progress block h-full bg-gradient-to-r from-blue-400 to-violet-400"
+                      className="slide-progress block h-full bg-gradient-to-r from-blue-400 to-sky-400"
                       style={{ ["--slide-duration" as string]: `${SLIDE_MS}ms` }}
                     />
                   )}

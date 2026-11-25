@@ -160,7 +160,7 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
           <div className="hidden items-center gap-3 lg:flex">
             <Link
               href="/contact"
-              className="group inline-flex items-center gap-2 rounded-full bg-brand-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-[0_8px_24px_-8px_rgba(79,70,229,0.6)] transition-transform hover:-translate-y-0.5"
+              className="group inline-flex items-center gap-2 rounded-full bg-brand-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-[0_8px_24px_-8px_rgba(37, 99, 235,0.6)] transition-transform hover:-translate-y-0.5"
             >
               Get in touch
               <Arrow className="size-4 transition-transform group-hover:translate-x-0.5" />

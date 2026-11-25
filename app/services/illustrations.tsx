@@ -6,7 +6,7 @@ function Defs() {
     <defs>
       <linearGradient id="g-brand" x1="0" y1="0" x2="1" y2="1">
         <stop offset="0%" stopColor="#60a5fa" />
-        <stop offset="100%" stopColor="#a78bfa" />
+        <stop offset="100%" stopColor="#38bdf8" />
       </linearGradient>
       <linearGradient id="g-card" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0%" stopColor="#16213a" />
@@ -46,14 +46,14 @@ function Web() {
       {[44, 166, 288].map((x) => (
         <g key={x}>
           <rect x={x} y="210" width="108" height="76" rx="10" fill="rgba(255,255,255,0.04)" stroke={line} />
-          <rect x={x + 12} y="224" width="28" height="28" rx="8" fill="rgba(167,139,250,0.25)" />
+          <rect x={x + 12} y="224" width="28" height="28" rx="8" fill="rgba(56, 189, 248,0.25)" />
           <rect x={x + 12} y="262" width="70" height="8" rx="4" fill={line} />
         </g>
       ))}
       {/* code window */}
       <g className="animate-float">
-        <rect x="300" y="250" width="200" height="140" rx="16" fill="#0a1020" stroke="rgba(167,139,250,0.4)" strokeWidth="1.5" />
-        <text x="318" y="282" fontFamily="monospace" fontSize="12" fill="#a78bfa">export default</text>
+        <rect x="300" y="250" width="200" height="140" rx="16" fill="#0a1020" stroke="rgba(56, 189, 248,0.4)" strokeWidth="1.5" />
+        <text x="318" y="282" fontFamily="monospace" fontSize="12" fill="#38bdf8">export default</text>
         <text x="318" y="302" fontFamily="monospace" fontSize="12" fill="#60a5fa">  function Page() {"{"}</text>
         <text x="318" y="322" fontFamily="monospace" fontSize="12" fill="#cbd5e1">    return &lt;App /&gt;</text>
         <text x="318" y="342" fontFamily="monospace" fontSize="12" fill="#60a5fa">  {"}"}</text>
@@ -86,7 +86,7 @@ function Phone({ x, y, variant }: { x: number; y: number; variant: 0 | 1 }) {
           {[196, 236, 276].map((yy) => (
             <g key={yy}>
               <rect x="20" y={yy} width="130" height="32" rx="10" fill="rgba(255,255,255,0.05)" />
-              <circle cx="38" cy={yy + 16} r="8" fill="rgba(167,139,250,0.4)" />
+              <circle cx="38" cy={yy + 16} r="8" fill="rgba(56, 189, 248,0.4)" />
               <rect x="54" y={yy + 12} width="60" height="8" rx="4" fill="rgba(255,255,255,0.2)" />
             </g>
           ))}
@@ -231,7 +231,7 @@ function AI() {
       {mid.map((my) => <line key={`m-${my}`} x1="200" y1={my} x2="300" y2="210" stroke="rgba(255,255,255,0.1)" />)}
       {left.map((ly, i) => <line key={`f-${ly}`} x1="70" y1={ly} x2="200" y2={mid[i % 3]} stroke="url(#g-brand)" strokeWidth="2" strokeDasharray="5 8" className="flow-dash" />)}
       {left.map((ly) => <circle key={`l-${ly}`} cx="70" cy={ly} r="9" fill="#0a1020" stroke="rgba(96,165,250,0.6)" strokeWidth="2" />)}
-      {mid.map((my) => <circle key={`c-${my}`} cx="200" cy={my} r="11" fill="#0a1020" stroke="rgba(167,139,250,0.7)" strokeWidth="2" />)}
+      {mid.map((my) => <circle key={`c-${my}`} cx="200" cy={my} r="11" fill="#0a1020" stroke="rgba(56, 189, 248,0.7)" strokeWidth="2" />)}
       {/* agent core */}
       <circle cx="300" cy="210" r="56" fill="url(#g-brand)" opacity="0.18" filter="url(#glow)" className="pulse-soft" />
       <circle cx="300" cy="210" r="38" fill="#0a1020" stroke="url(#g-brand)" strokeWidth="3" />
@@ -244,7 +244,7 @@ function AI() {
       </g>
       <g className="animate-float [animation-delay:1s]">
         <rect x="380" y="180" width="130" height="60" rx="14" {...card} />
-        <text x="394" y="204" fontFamily="monospace" fontSize="11" fill="#a78bfa">{"{ \"intent\": "}</text>
+        <text x="394" y="204" fontFamily="monospace" fontSize="11" fill="#38bdf8">{"{ \"intent\": "}</text>
         <text x="394" y="222" fontFamily="monospace" fontSize="11" fill="#60a5fa">{"  \"refund\" }"}</text>
       </g>
       <g className="animate-float [animation-delay:2s]">
@@ -254,7 +254,7 @@ function AI() {
         <text x="400" y="316" fontFamily="sans-serif" fontSize="11" fill="#e2e8f0">Ticket updated</text>
         <text x="400" y="332" fontFamily="sans-serif" fontSize="10" fill="#94a3b8">via CRM API</text>
       </g>
-      {[100, 210, 320].map((y) => <path key={y} d={`M338 210 C 350 210, 350 ${y}, 360 ${y}`} fill="none" stroke="rgba(167,139,250,0.4)" strokeWidth="1.5" />)}
+      {[100, 210, 320].map((y) => <path key={y} d={`M338 210 C 350 210, 350 ${y}, 360 ${y}`} fill="none" stroke="rgba(56, 189, 248,0.4)" strokeWidth="1.5" />)}
       <text x="70" y="370" textAnchor="middle" fontFamily="sans-serif" fontSize="11" fill="#94a3b8">Your data</text>
       <text x="300" y="300" textAnchor="middle" fontFamily="sans-serif" fontSize="11" fill="#94a3b8">Agent</text>
     </svg>
@@ -278,7 +278,7 @@ function Design() {
       </g>
       {/* arrow */}
       <path d="M232 210 h46" stroke="url(#g-brand)" strokeWidth="3" strokeLinecap="round" strokeDasharray="6 7" className="flow-dash" />
-      <path d="M272 200 l10 10 l-10 10" fill="none" stroke="#a78bfa" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M272 200 l10 10 l-10 10" fill="none" stroke="#38bdf8" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
       {/* final UI */}
       <g className="animate-float">
         <rect x="296" y="40" width="210" height="320" rx="22" {...card} />
@@ -296,7 +296,7 @@ function Design() {
       {/* palette */}
       <g className="animate-float [animation-delay:1.2s]">
         <rect x="200" y="12" width="120" height="36" rx="18" fill="#16213a" stroke="rgba(255,255,255,0.15)" />
-        {["#60a5fa", "#a78bfa", "#f0abfc", "#34d399"].map((c, i) => <circle key={c} cx={222 + i * 26} cy="30" r="8" fill={c} />)}
+        {["#60a5fa", "#38bdf8", "#7dd3fc", "#34d399"].map((c, i) => <circle key={c} cx={222 + i * 26} cy="30" r="8" fill={c} />)}
       </g>
     </svg>
   );
