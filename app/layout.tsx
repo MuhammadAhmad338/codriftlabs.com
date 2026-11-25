@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { CookieBanner } from "./cookie-banner";
 import { DM_Sans, Plus_Jakarta_Sans } from "next/font/google";
 
 const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-sans-display", display: "swap" });
@@ -24,6 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html className={`${dmSans.variable} ${jakarta.variable} scroll-smooth`} lang="en">
       <body className="bg-white text-[#0b1220] font-sans antialiased">
         {children}
+        <CookieBanner />
       </body>
     </html>
   );
