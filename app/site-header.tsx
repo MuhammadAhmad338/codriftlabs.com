@@ -102,8 +102,8 @@ export function SiteHeader({ current = "home" }: SiteHeaderProps) {
     <header className="fixed inset-x-0 top-0 z-50">
       {/* Utility strip */}
       <div
-        className={`hidden overflow-hidden border-b text-xs transition-all duration-300 lg:block ${
-          scrolled ? "h-0 border-transparent opacity-0" : "h-9 border-white/10 opacity-100"
+        className={`hidden overflow-hidden text-xs transition-[height,opacity] duration-300 lg:block ${
+          scrolled ? "h-0 border-b-0 opacity-0" : "h-9 border-b border-white/10 opacity-100"
         } bg-[#070c17] text-white/70`}
       >
         <div className="mx-auto flex h-9 max-w-7xl items-center justify-between px-6 lg:px-10">
