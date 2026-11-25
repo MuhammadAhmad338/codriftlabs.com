@@ -1,13 +1,13 @@
-import Image from "next/image";
 import Link from "next/link";
+import Image from "next/image";
+import { Reveal } from "./reveal";
+import { Hero } from "./home/hero";
 import { SiteHeader } from "./site-header";
 import { SiteFooter } from "./site-footer";
 import { ContactForm } from "./contact-form";
-import { Reveal } from "./reveal";
-import { Hero } from "./home/hero";
 import { StatCounter } from "./home/stat-counter";
-import { IndustriesTabs } from "./home/industries-tabs";
 import { CaseCarousel } from "./home/case-carousel";
+import { IndustriesTabs } from "./home/industries-tabs";
 import { differentiators, engagementSteps, insights, services, stats, techGroups } from "./site-data";
 
 function Arrow({ className = "size-4" }: { className?: string }) {
